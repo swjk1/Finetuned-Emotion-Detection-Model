@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+env/
+.env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Byte-compiled / caches
+*.so
+
+# Hugging Face / model artifacts (often large) - avoid pushing large models
+emotion_wav2vec2_finetuned/
+results/
+AudioWAV/
+
+# Local config
+*.log
+
+# VS Code
+.vscode/

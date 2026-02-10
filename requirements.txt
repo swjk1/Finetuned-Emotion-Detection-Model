@@ -1,0 +1,16 @@
+numpy
+torch
+transformers
+datasets
+evaluate
+soundfile
+librosa
+scipy
+streamlit
+st-audiorec
+streamlit-mic-recorder
+
+# Optional / recommended
+# ipython
+# jupyter
+# git+https://github.com/AIyer/st-audiorec (if pip name differs)
