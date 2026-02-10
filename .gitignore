@@ -18,6 +18,7 @@ venv/
 emotion_wav2vec2_finetuned/
 results/
 AudioWAV/
+AudioWAV.zip
 
 # Local config
 *.log
