@@ -3,14 +3,15 @@ torch
 transformers
 datasets
 evaluate
-soundfile
+SoundFile
 librosa
 scipy
 streamlit
-st-audiorec
 streamlit-mic-recorder
+st-audiorec
 
-# Optional / recommended
-# ipython
-# jupyter
-# git+https://github.com/AIyer/st-audiorec (if pip name differs)
+# Notes:
+# - `SoundFile` is the pip name for the `soundfile` module.
+# - `st-audiorec` and `streamlit-mic-recorder` are optional front-end helpers; keep both if you
+#   use either `st_audiorec` or `streamlit_mic_recorder` in different scripts.
+# - For large model files, use Git LFS or keep them out of the repo (they are in .gitignore).
