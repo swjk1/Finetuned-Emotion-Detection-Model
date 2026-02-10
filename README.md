@@ -17,5 +17,3 @@ streamlit run app.py
 Notes
 - If you have large model files, use Git LFS or upload them as GitHub Releases.
 - The `requirements.txt` lists the primary Python dependencies used by the project.
-# Finetuned-Emotion-Detection-Model
-Finetuned a wav2vec2 model and used the Cream-D datasest. 
